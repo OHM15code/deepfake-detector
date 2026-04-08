@@ -1,0 +1,4 @@
+.env
+__pycache__/
+mobilenet_finetuned.pt
+.venv

@@ -1,0 +1,23 @@
+[project]
+name = "deepfake-2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "argon2-cffi>=25.1.0",
+    "bcrypt>=5.0.0",
+    "dotenv>=0.9.9",
+    "fastapi[standard]>=0.135.2",
+    "passlib>=1.7.4",
+    "pillow>=12.2.0",
+    "psycopg2>=2.9.11",
+    "pydantic[email]>=2.12.5",
+    "python-jose>=3.5.0",
+    "python-multipart>=0.0.22",
+    "sqlalchemy>=2.0.48",
+    "timm>=1.0.26",
+    "torch>=2.11.0",
+    "torchvision>=0.26.0",
+    "uvicorn>=0.42.0",
+]
